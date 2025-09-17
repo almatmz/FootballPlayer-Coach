@@ -1,0 +1,3 @@
+interface Coach {
+    void coach();
+}
